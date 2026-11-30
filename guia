@@ -6,10 +6,7 @@
 .hero h1{font-size:2rem;background:linear-gradient(135deg,#6C67BD,#697B93);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
 .hero p{color:#AA85B1;margin:1rem auto;max-width:700px}.wrap{max-width:800px;margin:0 auto;padding:2rem 1.5rem}
 .wrap h2{color:#6C67BD;font-size:1.25rem;margin:1.5rem 0 .8rem}.wrap p{margin:.8rem 0}
-.nav{display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap;padding:1rem}.nav a{color:#697B93;text-decoration:none;padding:.5rem 1rem;border:1px solid #26263a;border-radius:8px}
 .rodape{text-align:center;padding:2rem;color:#6b6880;font-size:.85rem}.rodape a{color:#697B93}</style></head>
 <body><div class="hero"><h1>Guia — Claude Mods Video</h1><p>Exemplos inspirados no vídeo do Tristan sobre Claude Mods — roteiro original</p></div>
-<div class="nav"><a href="https://linnoff88-dev.github.io/arckhe-claude-mods-video/">Início</a><a href="https://linnoff88-dev.github.io/arckhe-claude-mods-video/videos/">Vídeos</a></div>
-<div class="wrap"><h2>Sobre</h2><p>Recurso educacional independente, não é produto da Anthropic. Conteúdo aberto do ARCKHÉ AI.</p>
-<h2>Como usar</h2><p>Instale os mods de exemplo no Claude Code, abra um projeto e rode os prompts em <code>roteiro/pt.json</code>.</p></div>
+<div class="wrap"><h2>Sobre</h2><p>Recurso educacional independente, não é produto da Anthropic. Conteúdo aberto do ARCKHÉ AI.</p></div>
 <div class="rodape">ARCKHÉ AI · <a href="https://github.com/linnoff88-dev/arckhe-claude-mods-video">arckhe-claude-mods-video</a></div></body></html>
