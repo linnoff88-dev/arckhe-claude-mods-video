@@ -22,4 +22,4 @@ Vídeo explicativo, com avatar e voz do Nei, sobre os **Mods do Claude Code** (l
 
 Roteiro em `roteiro/pt.json`. Avatar gerado pelo estúdio do HeyGen (assinatura, sem API), animações sincronizadas à fala pelo [Explicavideos v2](https://linnoff88-dev.github.io/arckhe-claude-mods-video/guia/), publicação por `scripts/publica.py` (MP4 e SRT no Release `video-v2.0.0`, player com capítulos em `videos/`). Versões EN/ES: roteiro traduzido pelo Codex (assinatura), avatar falando no idioma, publicadas por `scripts/publica_idiomas.py` em `videos/en/` e `videos/es/`.
 
-Exemplos inspirados no [vídeo do Tristan sobre Claude Mods](https://www.youtube.com/watch?v=LDn7rQKIFro); o roteiro é original. Recurso educacional independente, não é produto da Anthropic. Conteúdo aberto do [ARCKHé AI](https://github.com/linnoff88-dev/arckhe-claude-mods-video/tree/master/guia).
+Exemplos inspirados no [vídeo do Tristan sobre Claude Mods](https://www.youtube.com/watch?v=LDn7rQKIFro); o roteiro é original. Recurso educacional independente, não é produto da Anthropic. Conteúdo aberto do [ARCKHé AI](https://github.com/linnoff88-dev/arckhe-claude-mods-video/blob/master/guia).
