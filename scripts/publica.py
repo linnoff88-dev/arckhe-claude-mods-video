@@ -56,21 +56,21 @@ def main():
     (folder / 'completo.vtt').write_text('WEBVTT\n\n' + re.sub(r'(\d\d:\d\d:\d\d),(\d{3})', r'\1.\2', v['srt'].read_text()))
     caps = ''.join(f'<button type="button" data-time="{s}">{s // 60:02d}:{s % 60:02d} · {html.escape(c)}</button>' for s, c in v['chapters'])
     page = f'''<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Claude Mods em vídeo · ARCKHé AI</title><meta name="description" content="Vídeo explicativo com avatar do Nei: o que são os Mods do Claude Code, como funcionam por eventos, exemplos e como criar o seu.">
+<title>Claude Mods em vídeo · ARCKHÉ AI</title><meta name="description" content="Vídeo explicativo com avatar do Nei: o que são os Mods do Claude Code, como funcionam por eventos, exemplos e como criar o seu.">
 <style>:root{{color-scheme:dark}}*{{box-sizing:border-box}}body{{margin:0;background:#0D1321;color:#F0EBD8;font:18px/1.6 system-ui,sans-serif}}main{{max-width:1100px;margin:auto;padding:32px 16px}}
 a{{color:#FFC300}}h1{{font-size:clamp(1.8rem,5vw,2.8rem);line-height:1.15;margin:.4em 0}}h1 b{{color:#FFC300}}.lead{{color:#b9c3d0;max-width:780px}}
 .card{{background:#1D2D44;border:1px solid #3E5C76;border-radius:16px;padding:20px;margin:28px 0}}.card h2{{margin:0 0 4px;font-size:1.3rem}}.card h2 span{{color:#748CAB;font-size:1rem;font-weight:500}}.meta{{color:#b9c3d0;margin:0 0 12px}}
 video{{width:100%;aspect-ratio:16/9;background:#0a0f19;border-radius:12px}}
 summary{{cursor:pointer;color:#FFC300;margin-top:8px}}button{{display:block;background:#0D1321;color:#F0EBD8;border:1px solid #3E5C76;border-radius:8px;padding:10px 12px;margin:6px 0;text-align:left;cursor:pointer;width:100%;font:inherit;font-size:16px}}
 :focus-visible{{outline:3px solid #FFC300;outline-offset:3px}}footer{{color:#748CAB;font-size:15px;margin-top:40px}}</style></head>
-<body><main><nav><a href="https://linnoff88-dev.github.io/arckhe-claude-mods-video">ARCKHé AI</a> · <a href="https://github.com/{GH}">GitHub</a></nav>
+<body><main><nav><a href="https://linnoff88-dev.github.io/arckhe-claude-mods-video/arckhe-claude-mods-video">ARCKHÉ AI</a> · <a href="https://github.com/{GH}">GitHub</a></nav>
 <h1>Claude Mods: <b>o Claude Code que você mesmo muda.</b></h1>
 <p class="lead">Vídeo explicativo com avatar e voz do Nei: o que é um mod, como ele funciona por eventos (observar, alterar ou assumir), cinco exemplos, como criar o seu conversando com o Claude Code e os cuidados — temporário até virar plugin, fonte confiável e consumo de cota.</p>
 <section class="card" id="completo"><h2>Completo <span>{d}</span></h2>
 <video controls preload="metadata" playsinline><source src="{BASE}{v["name"]}.mp4" type="video/mp4"><track default kind="subtitles" src="completo.vtt" srclang="pt" label="Português"></video>
 <p><a href="{BASE}{v["name"]}.mp4">Baixar MP4</a> · <a href="{BASE}{v["name"]}.srt">Baixar legendas</a></p>
 <details open><summary>Capítulos</summary>{caps}</details></section>
-<footer>Produzido com o <a href="https://linnoff88-dev.github.io/arckhe-claude-mods-video/guia/">Explicavideos v2</a>. Exemplos inspirados no <a href="{FONTE}">vídeo do Tristan sobre Claude Mods</a>. Recurso educacional independente, não é produto da Anthropic. Conteúdo aberto do <a href="https://linnoff88-dev.github.io/arckhe-claude-mods-video">ARCKHé AI</a>.</footer></main>
+<footer>Produzido com o <a href="https://linnoff88-dev.github.io/arckhe-claude-mods-video/guia/">Explicavideos v2</a>. Exemplos inspirados no <a href="{FONTE}">vídeo do Tristan sobre Claude Mods</a>. Recurso educacional independente, não é produto da Anthropic. Conteúdo aberto do <a href="https://linnoff88-dev.github.io/arckhe-claude-mods-video/arckhe-claude-mods-video">ARCKHÉ AI</a>.</footer></main>
 <script>document.querySelectorAll('[data-time]').forEach(b=>b.addEventListener('click',()=>{{const v=b.closest('.card').querySelector('video');v.currentTime=Number(b.dataset.time);v.play();}}));</script></body></html>
 '''
     (folder / 'index.html').write_text(page)
