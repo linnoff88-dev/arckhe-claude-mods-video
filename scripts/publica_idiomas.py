@@ -17,12 +17,12 @@ T = {
                desc='Explainer video with Nei’s avatar: what Claude Code Mods are, how they work through events, examples, and how to create your own.',
                lead='Explainer video with Nei’s avatar and voice: what a mod is, how it works through events (observe, change, or take over), five examples, how to create your own by talking to Claude Code, and the precautions — temporary until it becomes a plugin, trusted sources only, and usage limits.',
                card='Full video', mp4='Download MP4', srt='Download subtitles', cap='Chapters',
-               foot=f'Made with <a href="https://linnoff88-dev.github.io/arckhe-claude-mods-video/guia/">Explicavideos v2</a>. Examples inspired by <a href="{FONTE}">Tristan’s video about Claude Mods</a>. Independent educational resource, not an Anthropic product. Open content from <a href="https://arckhe.club">ARCKHé AI</a>.'),
+               foot=f'Made with <a href="https://linnoff88-dev.github.io/arckhe-claude-mods-video/guia/">Explicavideos v2</a>. Examples inspired by <a href="{FONTE}">Tristan’s video about Claude Mods</a>. Independent educational resource, not an Anthropic product. Open content from <a href="https://linnoff88-dev.github.io/arckhe-claude-mods-video">ARCKHé AI</a>.'),
     'es': dict(title='Claude Mods en video', h1='Claude Mods: <b>el Claude Code que tú mismo cambias.</b>', track='Español',
                desc='Video explicativo con el avatar de Nei: qué son los Mods de Claude Code, cómo funcionan por eventos, ejemplos y cómo crear el tuyo.',
                lead='Video explicativo con el avatar y la voz de Nei: qué es un mod, cómo funciona por eventos (observar, modificar o asumir), cinco ejemplos, cómo crear el tuyo conversando con Claude Code y las precauciones: temporal hasta convertirse en plugin, solo de fuentes confiables y consumo del límite.',
                card='Completo', mp4='Descargar MP4', srt='Descargar subtítulos', cap='Capítulos',
-               foot=f'Producido con <a href="https://linnoff88-dev.github.io/arckhe-claude-mods-video/guia/">Explicavideos v2</a>. Ejemplos inspirados en el <a href="{FONTE}">video de Tristan sobre Claude Mods</a>. Recurso educativo independiente, no es un producto de Anthropic. Contenido abierto de <a href="https://arckhe.club">ARCKHé AI</a>.'),
+               foot=f'Producido con <a href="https://linnoff88-dev.github.io/arckhe-claude-mods-video/guia/">Explicavideos v2</a>. Ejemplos inspirados en el <a href="{FONTE}">video de Tristan sobre Claude Mods</a>. Recurso educativo independiente, no es un producto de Anthropic. Contenido abierto de <a href="https://linnoff88-dev.github.io/arckhe-claude-mods-video">ARCKHé AI</a>.'),
 }
 
 
@@ -78,7 +78,7 @@ def main():
         page = (f'<!doctype html><html lang="{lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">\n'
                 f'<title>{t["title"]} · ARCKHé AI</title><meta name="description" content="{html.escape(t["desc"])}">\n'
                 + ''.join(f'<link rel="alternate" hreflang="{l}" href="{PAGES}videos/{"" if l == "pt" else l + "/"}">' for l in LANGS) + f'\n{style}</head>\n'
-                f'<body><main><nav>{seletor(lang, "../")}<a href="https://arckhe.club">ARCKHé AI</a> · <a href="https://github.com/{GH}">GitHub</a></nav>\n'
+                f'<body><main><nav>{seletor(lang, "../")}<a href="https://linnoff88-dev.github.io/arckhe-claude-mods-video">ARCKHé AI</a> · <a href="https://github.com/{GH}">GitHub</a></nav>\n'
                 f'<h1>{t["h1"]}</h1>\n<p class="lead">{html.escape(t["lead"])}</p>\n'
                 f'<section class="card" id="completo"><h2>{t["card"]} <span>{d}</span></h2>\n'
                 f'<video controls preload="metadata" playsinline><source src="{url}" type="video/mp4"><track default kind="subtitles" src="completo.vtt" srclang="{lang}" label="{t["track"]}"></video>\n'

@@ -63,14 +63,14 @@ a{{color:#FFC300}}h1{{font-size:clamp(1.8rem,5vw,2.8rem);line-height:1.15;margin
 video{{width:100%;aspect-ratio:16/9;background:#0a0f19;border-radius:12px}}
 summary{{cursor:pointer;color:#FFC300;margin-top:8px}}button{{display:block;background:#0D1321;color:#F0EBD8;border:1px solid #3E5C76;border-radius:8px;padding:10px 12px;margin:6px 0;text-align:left;cursor:pointer;width:100%;font:inherit;font-size:16px}}
 :focus-visible{{outline:3px solid #FFC300;outline-offset:3px}}footer{{color:#748CAB;font-size:15px;margin-top:40px}}</style></head>
-<body><main><nav><a href="https://arckhe.club">ARCKHé AI</a> · <a href="https://github.com/{GH}">GitHub</a></nav>
+<body><main><nav><a href="https://linnoff88-dev.github.io/arckhe-claude-mods-video">ARCKHé AI</a> · <a href="https://github.com/{GH}">GitHub</a></nav>
 <h1>Claude Mods: <b>o Claude Code que você mesmo muda.</b></h1>
 <p class="lead">Vídeo explicativo com avatar e voz do Nei: o que é um mod, como ele funciona por eventos (observar, alterar ou assumir), cinco exemplos, como criar o seu conversando com o Claude Code e os cuidados — temporário até virar plugin, fonte confiável e consumo de cota.</p>
 <section class="card" id="completo"><h2>Completo <span>{d}</span></h2>
 <video controls preload="metadata" playsinline><source src="{BASE}{v["name"]}.mp4" type="video/mp4"><track default kind="subtitles" src="completo.vtt" srclang="pt" label="Português"></video>
 <p><a href="{BASE}{v["name"]}.mp4">Baixar MP4</a> · <a href="{BASE}{v["name"]}.srt">Baixar legendas</a></p>
 <details open><summary>Capítulos</summary>{caps}</details></section>
-<footer>Produzido com o <a href="https://linnoff88-dev.github.io/arckhe-claude-mods-video/guia/">Explicavideos v2</a>. Exemplos inspirados no <a href="{FONTE}">vídeo do Tristan sobre Claude Mods</a>. Recurso educacional independente, não é produto da Anthropic. Conteúdo aberto do <a href="https://arckhe.club">ARCKHé AI</a>.</footer></main>
+<footer>Produzido com o <a href="https://linnoff88-dev.github.io/arckhe-claude-mods-video/guia/">Explicavideos v2</a>. Exemplos inspirados no <a href="{FONTE}">vídeo do Tristan sobre Claude Mods</a>. Recurso educacional independente, não é produto da Anthropic. Conteúdo aberto do <a href="https://linnoff88-dev.github.io/arckhe-claude-mods-video">ARCKHé AI</a>.</footer></main>
 <script>document.querySelectorAll('[data-time]').forEach(b=>b.addEventListener('click',()=>{{const v=b.closest('.card').querySelector('video');v.currentTime=Number(b.dataset.time);v.play();}}));</script></body></html>
 '''
     (folder / 'index.html').write_text(page)
